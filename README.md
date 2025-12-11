@@ -1,5 +1,5 @@
 # trabalho-final-de-POO
-Basicamente o README do codigo
+README do meu sistema dedicada a pessoas nerds
 # Meu Acervo Nerd
 
 ## Descrição
@@ -17,8 +17,7 @@ Sistema para gerenciar um acervo de itens nerds como HQs, action figures, board 
 - Sem dependências externas (tudo em memória).
 
 ## Integrantes da Equipe
-- Seu Nome (RA: XXXX)
-- [Outro integrante se tiver]
+- Felicia da Trindade Justino 5166921
 
 ## Alterações nos Requisitos
 - Backup criptografado: Simulado com Base64 em arquivo .txt (em produção seria na nuvem).
